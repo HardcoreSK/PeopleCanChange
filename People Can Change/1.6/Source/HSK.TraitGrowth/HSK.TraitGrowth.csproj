@@ -12,7 +12,7 @@
     <RimWorldVersion>$(Version)</RimWorldVersion>
     <RimWorldBuildOutputPath>$(MSBuildThisFileDirectory)../../../$(Version)/Assemblies/</RimWorldBuildOutputPath>
     <RimWorldReferenceVersion Condition="'$(Version)' == '1.6'">1.6.*</RimWorldReferenceVersion>
-    <RimWorldReferenceVersion Condition="'$(Version)' == '1.7'">1.7.4977-alpha.1</RimWorldReferenceVersion>
+    <RimWorldReferenceVersion Condition="'$(Version)' == '1.7'">1.7.5028-unstable</RimWorldReferenceVersion>
     <RimWorldHarmonyVersion Condition="'$(Version)' == '1.6'">2.3.*</RimWorldHarmonyVersion>
     <RimWorldHarmonyVersion Condition="'$(Version)' == '1.7'">3.0.0-rc.2</RimWorldHarmonyVersion>
     <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
